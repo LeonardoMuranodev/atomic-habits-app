@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "postgres-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://postgres:TU_PASSWORD@db.tu-proyecto.supabase.co:5432/postgres"
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "tu_token_aqui"
+      },
+      "disabled": true 
+    }
+  }
+}
