@@ -36,6 +36,18 @@
       "sourceType": "github",
       "skillPath": "skills/.curated/zod/SKILL.md",
       "computedHash": "e15dbf6f7f4f81616843cf855cbc984ad301455c7e298d7820c02fb3280e16f3"
+    },
+    "supabase-remix-architecture": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": "skills/supabase-remix-architecture/SKILL.md",
+      "computedHash": ""
+    },
+    "game-juice-and-ui": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": "skills/game-juice-and-ui/SKILL.md",
+      "computedHash": ""
     }
   }
 }
